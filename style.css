@@ -1,0 +1,81 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  overflow-x: hidden;
+}
+.navbar {
+  position: fixed;
+  scroll-behavior: smooth;
+  top: 0;
+  width: 100%;
+  z-index: 999;
+}
+h1 {
+  /* font-family: "Playwrite PL", cursive;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal; */
+  font-family: "Google Sans Code", monospace;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+.navbar-brand {
+  font-family: "Google Sans Code", monospace;
+  font-optical-sizing: auto;
+  font-weight: bolder;
+  font-style: normal;
+}
+.nav-item {
+  color: #0088ff;
+}
+.nav-item a:hover {
+  color: #0088ff;
+  cursor: pointer;
+}
+.carousel-item {
+  width: 100%;
+  height: 100vh;
+}
+.style {
+  font-family: "Playwrite PL", cursive;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+.p-2 {
+  text-align: justify;
+}
+/* #id{
+    width: 100%;
+    height: 20px;
+} */
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.4s ease;
+  box-shadow: 0 0 20px rgba(0, 123, 255, 0.2);
+}
+.card-img-top {
+  height: 250px;
+  object-fit: cover;
+}
+.team img {
+  width: 80%;
+  height: 80vh;
+}
+.form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+.btn-primary:hover {
+  background-color: #0b5ed7;
+  border-color: #0a58ca;
+}
+
+.contact-section {
+  background: linear-gradient(to right, #f8f9fa, #e9ecef);
+}

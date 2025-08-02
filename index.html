@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MediCare Health</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Bitcount+Prop+Single:wght@100..900&family=Dancing+Script:wght@400..700&family=Domine:wght@400..700&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Noto+Serif+Old+Uyghur&family=PT+Serif+Caption:ital@0;1&family=Playwrite+PL:wght@100..400&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css"
+        integrity="sha512-1PKOgIY59xJ8Co8+NE6FZ+LOAZKjy+KY8iq0G4B3CyeY6wYHN3yt9PW0XpSriVlkMXe40PTKnXrLnZ9+fkDaog=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary px-4">
+            <div class="container-fluid">
+                <a class="navbar-brand fs-3" href="#">Medi<span class="text-primary">Care</span> Health</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fs-5 text-center">
+                        <li class="nav-item">
+                            <a class="nav-link active text-primary" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">About</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Services
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+                                <li><a class="dropdown-item" href="#">Cardiology</a></li>
+                                <li><a class="dropdown-item" href="#">Neurology</a></li>
+                                <li><a class="dropdown-item" href="#">Pediatrics</a></li>
+                                <li><a class="dropdown-item" href="#">Surgery</a></li>
+                            </ul>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Our Team</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contact</a>
+                        </li>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div id="hospitalSlider" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <img src="./Assets/piron-guillaume-U4FyCp3-KzY-unsplash.jpg" class="d-block w-100"
+                        alt="Hospital Exterior">
+                    <div class="carousel-caption d-none d-md-block" class="text">
+                        <h5>Welcome to MediCare Hospital</h5>
+                        <p>Quality healthcare with compassion and professionalism.</p>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <img src="./Assets/successful-medical-team.jpg" class="d-block w-100" alt="Doctor Team">
+                    <div class="carousel-caption d-none d-md-block" class="text">
+                        <h5>Expert Doctors</h5>
+                        <p>Our team is dedicated to your health and well-being.</p>
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="carousel-item">
+                    <img src="./Assets/benyamin-bohlouli-e7MJLM5VGjY-unsplash.jpg" class="d-block w-100"
+                        alt="Operation Theater">
+                    <div class="carousel-caption d-none d-md-block" class="text">
+                        <h5>Advanced Facilities</h5>
+                        <p>State-of-the-art equipment and emergency services available 24/7.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#hospitalSlider" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#hospitalSlider" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+    </header>
+    <!-- about -->
+    <section class="about my-5">
+        <div class="container">
+            <div>
+                <h1 class="style text-center" data-aos="fade-right">About <span class="text-primary">Hospital</span>
+                </h1>
+                <hr class="w-25 m-auto">
+            </div>
+            <div class="row">
+                <div class="col-sm-12 col-md-6 col-lg-6 col-12 my-5">
+                    <h1 class="style  text-primary" data-aos="fade-right"> hospital Details</h1>
+                    <p class="p-2" data-aos="fade-right"> A hospital is a healthcare institution that provides treatment
+                        and care for people
+                        who are sick,
+                        injured, or in need of medical attention. It is equipped with advanced medical technology,
+                        experienced doctors, skilled nurses, and support staff who work together to ensure the
+                        well-being of patients. Hospitals offer a range of services, including emergency care,
+                        surgeries, maternity care, diagnostics, and specialized treatments. Their primary goal is to
+                        save lives, relieve suffering, and promote health in the community.
+                    </p>
+                    <button type="button" class="btn btn-primary mb-4" data-aos="fade-right">More About
+                        Hospital</button>
+                    <!-- Accordion -->
+                    <div class="accordion" id="accordionExample" data-aos="fade-right">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                    What services does MediCare Hospital offer?
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p> MediCare Hospital offers a wide range of services including emergency care,
+                                        surgery, diagnostics, maternity services, and specialized treatments like
+                                        cardiology and orthopedics.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                    Do you provide emergency services?
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p>Yes, our emergency department operates 24/7 with trained professionals and
+                                        life-saving equipment for critical care and immediate treatment.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                    How can I book an appointment?
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p>You can book an appointment through our website, mobile app, or by calling our
+                                        helpline at 123-456-789. Walk-in patients are also welcome.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-sm-12 col-md-6 col-lg-6 col-12 m-auto" data-aos="fade-left">
+                    <img src="./Assets/a-photograph-of-a-modern-hospital-buildi_hfiGcpzkTgKaQjRSm9d-Uw_uDveHE0CQbiGO6zMSbx6Ag.jpeg"
+                        alt="" class="img-fluid img-thumbnail" style="width: 100%;height: 80vh;">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- services -->
+    <section class="services py-4 bg-light">
+        <div class="container">
+            <div class="text-center my-5">
+                <h1 class="style" class="text-center">Our <span class="text-primary">Services</span> </h1>
+                <hr class="w-25 m-auto">
+            </div>
+            <div class="container py-5">
+                <div class="row g-4">
+                    <!-- Doctor Card 1 -->
+                    <div class="col-sm-12 col-md-6 col-lg-4" data-aos="fade-up">
+                        <div class="card h-100 text-center shadow rounded-5">
+                            <img src="./Assets/heart.jpg" class="card-img-top rounded-top" alt="Doctor 1">
+                            <div class="card-body">
+                                <h5 class="card-title">Dr. Emily Carter</h5>
+                                <p class="card-text">Cardiologist with 10+ years of experience in heart care.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Doctor Card 2 -->
+                    <div class="col-sm-12 col-md-6 col-lg-4" data-aos="fade-down">
+                        <div class="card h-100 text-center shadow rounded-5">
+                            <img src="./Assets/Orthopedic specialist.jpg" class="card-img-top rounded-top"
+                                alt="Doctor 2">
+                            <div class="card-body">
+                                <h5 class="card-title">Dr.James Walker</h5>
+                                <p class="card-text">Orthopedic specialist helping patients regain mobility.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Doctor Card 3 -->
+                    <div class="col-sm-12 col-md-6 col-lg-4" data-aos="zoom-in">
+                        <div class="card h-100 text-center shadow rounded-5">
+                            <img src="./Assets/pediatric.jpg" class="card-img-top rounded-top" alt="Doctor 3">
+                            <div class="card-body">
+                                <h5 class="card-title">Dr. Olivia Bennett</h5>
+                                <p class="card-text">Expert in pediatric care with a child-friendly approach.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Doctor Card 4 -->
+                    <div class="col-sm-12 col-md-6 col-lg-4" data-aos="flip-left">
+                        <div class="card h-100 text-center shadow rounded-5">
+                            <img src="./Assets/Neurosurgeon.jpg" class="card-img-top rounded-top" alt="Doctor 4">
+                            <div class="card-body">
+                                <h5 class="card-title">Dr. Ethan Brooks</h5>
+                                <p class="card-text">Neurosurgeon with a focus on precision and patient safety.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Doctor Card 5 -->
+                    <div class="col-sm-12 col-md-6 col-lg-4" data-aos="fade-right">
+                        <div class="card h-100 text-center shadow rounded-5">
+                            <img src="./Assets/Dermatologist.jpg" class="card-img-top rounded-top" alt="Doctor 5">
+                            <div class="card-body">
+                                <h5 class="card-title">Dr.Sophia Reed</h5>
+                                <p class="card-text">Dermatologist specializing in skin wellness and care.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Doctor Card 6 -->
+                    <div class="col-sm-12 col-md-6 col-lg-4">
+                        <div class="card h-100 text-center shadow rounded-5" data-aos="flip-up">
+                            <img src="./Assets/General Physician.jpg" class="card-img-top rounded-top" alt="Doctor 6">
+                            <div class="card-body">
+                                <h5 class="card-title">Dr. Michael Davis</h5>
+                                <p class="card-text">General Physician offering holistic family healthcare.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container-fluid p-0">
+            <div class="text-center my-5">
+                <h1 class="style" class="text-center">Our <span class="text-primary">Team</span> </h1>
+                <hr class="w-25 m-auto">
+            </div>
+            <div class="row g-0">
+                <div class="col-12" class="team">
+                    <img src="./Assets/team.jpg" alt="Our Medical Team" class="img-fluid w-100">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- contact -->
+    <section class="contact-section py-5 bg-light"data-aos="flip-left">
+        <div class="container">
+            <div class="text-center my-5">
+                <h1 class="style" class="text-center"><span class="text-primary">Contact</span>Us </h1>
+                <hr class="w-25 m-auto">
+            </div>
+
+            <form>
+                <div class="row g-4 shadow p-4 bg-white rounded-4">
+                    <!-- Name -->
+                    <div class="col-md-12">
+                        <label for="name" class="form-label">Full Name</label>
+                        <input type="text" class="form-control shadow-sm" id="name" placeholder="Enter Name" required>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="col-md-12">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" class="form-control shadow-sm" id="email" placeholder="Enter email"
+                            required>
+                    </div>
+
+                    <!-- Subject -->
+                    <div class="col-12">
+                        <label for="appointment" class="form-label">Get Appointment</label>
+                        <input type="text" class="form-control shadow-sm" id="subject" placeholder="Enter Information"required>
+                    </div>
+
+                    <!-- Message -->
+                    <div class="col-12">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea class="form-control shadow-sm" id="message" rows="5"
+                            placeholder="Type your message here..." required></textarea>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="col-12 text-center">
+                        <button type="submit" class="btn btn-primary px-5 py-2 mt-3 shadow">Send Message</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-white text-dark py-4">
+  <div class="container">
+    <div class="row">
+      
+      <!-- About Section -->
+      <div class="col-md-4 mb-3">
+        <h5 class="style text-primary">MediCare Hospital</h5>
+        <p>Providing trusted and compassionate healthcare with modern facilities and expert staff.</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-3">
+        <h5 class="style text-primary">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-dark text-decoration-none">Home</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">About Us</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Departments</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-md-4 mb-3">
+        <h5 class="style text-primary">Contact Us</h5>
+        <p><i class="bi bi-geo-alt-fill"></i> 123 Health St, Cityville</p>
+        <p><i class="bi bi-telephone-fill"></i> +1 (123) 456-7890</p>
+        <p><i class="bi bi-envelope-fill"></i> info@medicare.com</p>
+      </div>
+    </div>
+
+    <div class="text-center mt-3" style="font-size: large;">
+      &copy; 2025 MediCare Hospital. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+    AOS.init();
+</script>
+
+</html>
